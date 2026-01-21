@@ -1,0 +1,3 @@
+"""
+AI Debate Arena package.
+"""

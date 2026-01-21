@@ -1,0 +1,3 @@
+Title: Trust and Technology Adoption
+Year: 2022
+Summary: Surveys show that transparent oversight increases public willingness to adopt AI-powered healthcare tools by 18-24%. In the absence of governance, adoption stalls due to safety and privacy concerns.

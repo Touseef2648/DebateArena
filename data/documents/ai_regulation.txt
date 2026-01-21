@@ -1,0 +1,3 @@
+Title: AI Safety and Regulatory Frameworks
+Year: 2024
+Summary: Policy briefs argue that AI systems should be evaluated before deployment, mirroring how pharmaceuticals are assessed. The EU AI Act and US NIST AI Risk Management Framework provide early examples of governance that mixes audits, disclosure, and red teaming.

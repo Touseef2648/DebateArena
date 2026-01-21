@@ -1,0 +1,3 @@
+Title: Regulatory Lag in Emerging Tech
+Year: 2023
+Summary: Studies of aviation, biotech, and fintech show that formal policy trails technology by 5-9 years. When regulation arrives late, firms have already locked in architectures that are hard to audit.
